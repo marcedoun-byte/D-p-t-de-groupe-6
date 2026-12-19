@@ -1,4 +1,17 @@
-# D-p-t-de-groupe-6
-Ce dépôt est pour tout le groupe pour mieux travailler entre nous 
+# Projet Home Credit — Groupe 6
 
-📘 **Nouveau dans le groupe ?** Lisez d’abord le [guide de contribution](CONTRIBUER.md) : configuration de Git, connexion à GitHub et règles de travail en équipe.
+## Installation
+```bash
+pip install -r requirements.txt
+```
+
+## Données
+Placez `train.csv` et `test.csv` dans `data/`. Les fichiers sont ignorés par Git.
+Pour ce sujet, `a_decider.csv` ou `application_test.csv` sont aussi acceptés comme jeu de test.
+
+## Exécution
+```bash
+python main.py
+```
+
+Le score de contrôle est affiché et la soumission est écrite dans `sorties/soumission.csv`.
