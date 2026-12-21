@@ -1,4 +1,7 @@
-data/*.csv
+/train.csv
+/test.csv
+/a_decider.csv
+/application_test.csv
 sorties/
 *.pkl
 *.parquet
