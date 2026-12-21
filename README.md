@@ -6,8 +6,8 @@ pip install -r requirements.txt
 ```
 
 ## Données
-Placez `train.csv` et `test.csv` dans `data/`. Les fichiers sont ignorés par Git.
-Pour ce sujet, `a_decider.csv` ou `application_test.csv` sont aussi acceptés comme jeu de test.
+Placez `train.csv` et `test.csv` à la racine du dépôt. Les fichiers sont ignorés par Git.
+Pour ce sujet, `a_decider.csv` ou `application_test.csv` à la racine sont aussi acceptés comme jeu de test.
 
 ## Exécution
 ```bash

@@ -37,8 +37,8 @@ def trouver_chemin_test():
 
     candidats = [
         CHEMIN_TEST,
-        RACINE / "data" / "a_decider.csv",
-        RACINE / "data" / "application_test.csv",
+        RACINE / "a_decider.csv",
+        RACINE / "application_test.csv",
     ]
     for candidat in candidats:
         if candidat.is_file():
